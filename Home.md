@@ -1,2 +1,3 @@
 [[Editor]]  
-[[Lua]]
+[[Lua]]  
+[Lua Documentation](https://jacbo1.github.io/Progrimage/)
