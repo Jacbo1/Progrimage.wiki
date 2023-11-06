@@ -1,5 +1,48 @@
-## Documentation can be found [here](https://jacbo1.github.io/Progrimage/)
-# Lua Composites
+# Controls
+* Ctrl + C - Copy selection
+* Ctrl + V - Paste
+  * Files can also be pasted in
+* Ctrl + Z - Undo (currently not supported by everything)
+* Ctrl + Y - Redo
+* Ctrl + A - Marquee select entire canvas
+* A - Marquee select current layer
+* H - Flip current layer horizontally
+* V - Flip current layer vertically
+* Escape - Closes some popups/menus and clears the selection
+* Shift/Control - Modifier keys for some tools
+  * Rectangle tool - Holding shift draws squares
+  * Oval tool - Holding shift draws circles
+  * Line tool - Holding shift draws vertical or horizontal lines
+  * Move tool
+    * When moving, holding shift makes it only move on one axis (vertically or horizontally but not both)
+    * When resizing a selected area, holding shift maintains aspect ratio
+
+**Non-key controls**
+* Mouse scroll - Zoom in and out of the canvas centered on the cursor.
+* Marquee selections can be resized by dragging at any point on the edge, not just the dots while the marquee selection tool is active.
+  * When cropping, the crop tool must be active.
+
+# Supported file types
+* Import
+  * Png
+  * Jpeg
+  * Svg
+  * WebP (still image, first frame)
+  * Bmp
+  * Pbm
+  * Tiff
+  * Tga
+  * Dds
+  * Gif (still image, first frame)
+* Export
+  * Png
+  * Jpeg
+  * Bmp
+  * Tga
+
+# Lua
+Lua documentation can be found [here](https://jacbo1.github.io/Progrimage/)
+## Lua Composites
 ### Draw shapes to an image
 ![image](https://user-images.githubusercontent.com/86734639/221970379-a0a624b9-e1bd-4614-b1b8-fdbe0decfdaa.png)
 ```lua
@@ -52,7 +95,7 @@ function Run(image)
 	mask:dispose()
 end
 ```  
-# Lua Tools
+## Lua Tools
 ### Rectangle drawing tool
 ![output](https://user-images.githubusercontent.com/86734639/221978342-43e74a9a-10a0-400b-882b-674880bc86fc.gif)
 ```lua
